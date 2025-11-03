@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mots Magiques en Mouvement</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(120deg, #2e86de, #00b894);
+            color: white;
+            text-align: center;
+            padding: 40px;
+            overflow: hidden;
+        }
+
+        h1 {
+            font-size: 2em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+
+        table {
+            margin: 0 auto;
+            border-collapse: collapse;
+            width: 80%;
+            max-width: 800px;
+            background: rgba(255, 255, 255, 0.1);
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        td {
+            width: 120px;
+            height: 100px;
+            text-align: center;
+            vertical-align: middle;
+            font-weight: bold;
+            font-size: 1.2em;
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: transform 0.5s ease;
+        }
+
+        /* Effets de transformation */
+        .inverse {
+            transform: scaleX(-1);
+        }
+
+        .oblique {
+            transform: skewX(20deg);
+            color: #ffeaa7;
+        }
+
+        .vertical {
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+            color: #fdcb6e;
+        }
+
+        /* Animations */
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateX(0); }
+            50% { transform: translateX(15px); }
+        }
+
+        .bouge {
+            animation: bounce 2s infinite;
+        }
+
+        .tourne {
+            animation: spin 5s linear infinite;
+            color: #74b9ff;
+        }
+
+        .flotte {
+            animation: float 3s ease-in-out infinite;
+            color: #55efc4;
+        }
+
+        /* Effet au survol */
+        td:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: scale(1.2);
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #dfe6e9;
+        }
+    </style>
+</head>
+<body>
+    <h1>Mots en Folie</h1>
+
+    <table>
+        <tr>
+            <td class="inverse bouge">Bonjour</td>
+            <td class="oblique flotte">Pigier</td>
+            <td class="vertical tourne">Informatique</td>
+            <td class="bouge">Créativité</td>
+        </tr>
+        <tr>
+            <td class="tourne">HTML</td>
+            <td class="inverse flotte">CSS</td>
+            <td class="oblique bouge">Passion</td>
+            <td class="vertical">Code</td>
+        </tr>
+        <tr>
+            <td class="flotte">Projet</td>
+            <td class="inverse tourne">Aurèle</td>
+            <td class="oblique">Web</td>
+            <td class="bouge">Innovation</td>
+        </tr>
+    </table>
+
+    <footer>
+        <p>© 2025 YETONGNON Aurèle — Effets CSS et créativité</p>
+    </footer>
+</body>
+</html>
